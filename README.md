@@ -6,9 +6,9 @@ Entry for the make.fun bounty [Boost make.fun's newest posts on X](https://make.
 
 Four quote posts from [@proleon_](https://x.com/proleon_) quoting [@makefunai](https://x.com/makefunai), listed in [POSTS.json](POSTS.json):
 
-- https://x.com/proleon_/status/2138511841865474209
+- https://x.com/proleon_/status/2138518170482909437
 - https://x.com/proleon_/status/2138512010518409272
-- https://x.com/proleon_/status/2138512148716523700
+- https://x.com/proleon_/status/2138518314607603768
 - https://x.com/proleon_/status/2138512290102288721
 
 Run with Node:
