@@ -16,3 +16,6 @@ Run with Node:
 ```sh
 node main.ts
 ```
+
+![rank](https://make.fun/badge/boost-x-daily-20261230-2000/okenders/makefun-boost-x-daily-20261230-2000/rank.svg)
+![reward](https://make.fun/badge/boost-x-daily-20261230-2000/okenders/makefun-boost-x-daily-20261230-2000/reward.svg)
